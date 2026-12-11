@@ -1,0 +1,13 @@
+{
+  "name": "generic",
+  "language_codes": [],
+  "description": "Any two-speaker recording, language detected from the audio. Use when no better profile fits; pass --speakers to name the voices.",
+  "domain": "a recorded conversation between two people",
+  "speakers": [
+    {"code": "S1", "name": "Speaker 1", "cue": "the first voice heard in the recording"},
+    {"code": "S2", "name": "Speaker 2", "cue": "the second voice heard in the recording"}
+  ],
+  "language": "Write each stretch in the language actually spoken, in that language's own script (Hebrew in Hebrew letters, English in Latin letters, and so on). Never translate. Loanwords embedded in a sentence of another language stay in the script of the sentence they are embedded in, unless they are a quotation. Numbers (phone numbers, ID numbers, dates, sums) -> digits exactly as heard; mark [?] if unsure and never 'fix' a number.",
+  "readable_notes": "",
+  "gloss_language": "English"
+}

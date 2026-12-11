@@ -1,0 +1,14 @@
+{
+  "name": "hebrew-phone-call",
+  "language_codes": ["he-IL"],
+  "vocabulary": ["ביטוח לאומי", "ועדה", "גמלה", "נכות", "תלות", "ערר", "זכותך", "שותפים"],
+  "description": "Two-party phone call in Hebrew (office / caller), with English loanwords and occasional Yiddish.",
+  "domain": "a recorded phone call between a caller and an office worker",
+  "speakers": [
+    {"code": "C", "name": "Caller", "cue": "the person who called in, usually the thinner phone-line voice"},
+    {"code": "O", "name": "Office", "cue": "the office worker who answered, usually the clearer, closer voice"}
+  ],
+  "language": "The call is in Hebrew. Write Hebrew in Hebrew letters exactly as spoken, including colloquial forms, fillers (אה, אממ, כאילו, בקיצור, נו) and slang. English words and acronyms dropped into Hebrew speech -> keep them in Latin letters as said (OK, mail, SMS, WhatsApp, form). Yiddish or Aramaic phrases -> Hebrew letters. Numbers (phone numbers, ID numbers, dates, sums, file numbers) -> digits, exactly as heard, digit by digit when spelled out; mark [?] if unsure and never 'fix' a number. Never translate anything.",
+  "readable_notes": "- Keep names, numbers and dates exactly as in the verbatim text, including their [?] marks.",
+  "gloss_language": "Hebrew"
+}

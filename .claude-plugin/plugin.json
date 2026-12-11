@@ -1,0 +1,7 @@
+{
+  "name": "gemini-call-transcription",
+  "version": "0.1.3",
+  "description": "Verbatim + readable transcripts of recorded calls and conversations (Hebrew, English, Yiddish, mixed) via the Gemini API: ffmpeg segmentation, per-segment quality checks, stitched Markdown, optional RTL .docx.",
+  "author": { "name": "Menachem Handler" },
+  "keywords": ["transcription", "gemini", "audio", "calls", "hebrew", "yiddish"]
+}

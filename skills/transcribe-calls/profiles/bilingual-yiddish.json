@@ -1,0 +1,14 @@
+{
+  "name": "bilingual-yiddish",
+  "fast_supported": false,
+  "fast_note": "Yiddish is not in gemini-transcribe-1's language list",
+  "description": "Two-speaker English / Yiddish / Hebrew conversation with chassidic terminology (the original profile the script was built for). Rename the speakers before use.",
+  "domain": "a conversation between two men",
+  "speakers": [
+    {"code": "A", "name": "Speaker A", "cue": "the older man, the lower voice"},
+    {"code": "B", "name": "Speaker B", "cue": "the younger man"}
+  ],
+  "language": "The conversation mixes English, Yiddish and Hebrew, with chassidic terminology. Write each stretch in the language actually spoken. Never translate.\n- English -> Latin letters.\n- Hebrew and Yiddish sentences or phrases -> Hebrew letters, as spoken (Yiddish in Yiddish spelling, e.g. וואס, דאס, איז, געזאגט, ער האט).\n- Hebrew/Yiddish loanwords embedded inside an English sentence, the way frum English uses them (Rebbe, Hashem, davening, shiur, mamash, avodah, neshama, tzaddik, kedusha, Torah, gemara, chassidus, maamar, yetzer hara, bitachon, emunah, tefillah, etc.) -> keep them in Latin transliteration, chassidic/Ashkenazic pronunciation (Shabbos, bris, Toireh if that is how it is said).\n- Quoted pesukim, Chazal, Zohar, seforim names and maamarim -> Hebrew letters.\nChassidic terms: spell as commonly pronounced by chassidim. Rebbes and seforim: if the name is said, write it as heard (the Baal Shem Tov, the Rebbe Reb Elimelech, Noam Elimelech, Likutei Moharan, Tanya, Kedushas Levi...). Do not insert a name you did not hear.",
+  "readable_notes": "- Yiddish/Hebrew phrases stay in Hebrew letters; common frum-English loanwords (Rebbe, davening, mamash...) need no gloss.",
+  "gloss_language": "English"
+}
