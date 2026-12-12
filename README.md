@@ -88,6 +88,12 @@ Set `GEMINI_API_KEY` in the environment instead of `--key-file` if you prefer.
 - A Gemini API key on Google's paid tier is billed per audio second; on the free tier the
   script backs off on quota errors and continues.
 
+## Author
+
+Made by Menachem Handler. More of what I build with Claude, including my organization drawn
+as a subway map, is on my Claude Explore profile:
+[claude.ai/u/menachemhandler](https://claude.ai/u/menachemhandler).
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE). Not affiliated with Google or Anthropic.
