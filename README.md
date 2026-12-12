@@ -1,5 +1,7 @@
 # gemini-call-transcription
 
+**Download:** [gemini-call-transcription-0.1.3.plugin](https://github.com/handler92-byte/gemini-call-transcription/raw/main/download/gemini-call-transcription-0.1.3.plugin)
+
 A Cowork plugin with one skill, **transcribe-calls**: verbatim and readable transcripts of
 recorded calls and conversations (Hebrew, English, Yiddish or mixed) through the Gemini API.
 
@@ -16,7 +18,7 @@ What it produces per recording:
 ## Install in Cowork
 
 1. In a browser signed in to claude.ai, open https://claude.ai/plugins.
-2. Click **Add** → **Upload plugin**, choose `gemini-call-transcription.plugin`, check the preview,
+2. Click **Add** → **Upload plugin**, choose the `.plugin` file you downloaded, check the preview,
    click **Upload**. The plugin page then shows "Added" and the version.
 3. The Claude desktop app (Cowork) pulls the plugin down by itself within a few minutes.
 
